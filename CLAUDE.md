@@ -1,4 +1,4 @@
-# CLAUDE.md — Ebay-Shopify-Syncer
+# CLAUDE.md
 
 This file governs how Claude works on this project. Read it fully at the start of every session, then read `.planning/STATE.md` to know where the project currently stands.
 
